@@ -34,3 +34,6 @@ This is a software-based educational simulation. It does not measure an actual p
 - Integrate a physical pulse sensor.
 - Add abnormal reading alerts.
 - Develop a real-time heart-rate monitoring prototype.
+
+## Wokwi Simulation
+[Click here to view my project](https://wokwi.com/projects/483478831833992193)
